@@ -7,7 +7,7 @@ cask "akkoro" do
   desc "Menu bar panel for App Store status, downloads and sales"
   homepage "https://github.com/d4nielantoni/akkoro"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Akkoro.app"
 
