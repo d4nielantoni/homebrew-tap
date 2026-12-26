@@ -1,6 +1,6 @@
 cask "akkoro" do
-  version "1.0.0"
-  sha256 "133eeab2a97d0b59349e8176ebdf0cca5398f5c69cf0dee27f385109bc7a9e1d"
+  version "1.0.1"
+  sha256 "4d456822380ba5abf3a36a5210bbf37cbc0ae2713c7e5760f2c98b1bdd2f2f4c"
 
   url "https://github.com/d4nielantoni/akkoro/releases/download/v#{version}/Akkoro-#{version}.zip"
   name "Akkoro"
